@@ -1,8 +1,8 @@
 <!DOCTYPE html>
-<html lang="eng">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
-<META NAME="viewpoint" content="width=device-width, initial-scale=1">
+<META NAME="viewport" content="width=device-width, initial-scale=1">
 <title>Sign up | Innovate@DIAB</title>
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
@@ -22,8 +22,8 @@
         <input name="grade" placeholder="Year / Grade" required>
         <h3><span class="step">2</span> Parent / guardian</h3>
         <input name="parent_name" placeholder="Parent name" required>
-        <input name="Parent_email" type="email" placeholder="Email" required>
-        <input name="Parent_phone" type="tel" placeholder="Parent Phone" required>
+        <input name="parent_email" type="email" placeholder="Parent email" required>
+        <input name="parent_phone" type="tel" placeholder="Parent phone" required>
         <label><input type="checkbox" name="consent" value="Yes" required>
           My parent/guardian agrees to me joining Innovate@DIAB</label>
           <button class="btn">Count me in →</button>
@@ -32,6 +32,9 @@
 </section>
 
 <script>
+
+  for (let i = 0; i < 40; i++) words.innerHTML += "<div>" + "INNOVATION. CODING. ARTIFICIAL INTELLIGENCE. ".repeat(20) + "</div>";
+  
     function confetti() {
   for (let i = 0; i < 80; i++) {
     const c = document.createElement("i");
