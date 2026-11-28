@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="eng">
+<head>
+<meta charset="UTF-8">
+<META NAME="viewpoint" content="width=device-width, initial-scale=1">
+<title>Sign up | Innovate@DIAB</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="words" id="words"></div>
+<section>
+   <p><a href="index.html">← Back</a></p>
+<h2>Join from another school</h2>
+<p class="perks"><span>Free</span><span>Fridays on Zoom</span><span>Win prizes</span></p>
+    <form class="card" id="form">
+       <h3><span class="step">1</span> About you</h3>
+        <input name="name" placeholder="Full name" required>
+        <input name="email" type="email" placeholder="Email" required>
+        <input name="phone" type="tel" placeholder="Phone number" required>
+        <input name="school" placeholder="School" required>
+        <input name="grade" placeholder="Year / Grade" required>
+        <h3><span class="step">2</span> Parent / guardian</h3>
+        <input name="parent_name" placeholder="Parent name" required>
+        <input name="Parent_email" type="email" placeholder="Email" required>
+        <input name="Parent_phone" type="tel" placeholder="Parent Phone" required>
+        <label><input type="checkbox" name="consent" value="Yes" required>
+          My parent/guardian agrees to me joining Innovate@DIAB</label>
+          <button class="btn">Count me in →</button>
+          <p id="msg"></p>
+    </form>
+</section>
+
+<script>
+    function confetti() {
+  for (let i = 0; i < 80; i++) {
+    const c = document.createElement("i");
+    c.className = "confetti";
+    c.style.left = Math.random() * 100 + "vw";
+    c.style.background = ["#ec3750", "#1c4a2c", "#cddcbf", "#f7b6c2"][i % 4];
+    c.style.animationDelay = Math.random() * 0.6 + "s";
+    document.body.appendChild(c);
+    setTimeout(() => c.remove(), 3500);
+  }
+}
+const SHEET = "https://script.google.com/macros/s/AKfycbz666iXUGP_jEQ1z1PeDn1lQHclz9iD9TZH_1HsCQhdKF6B2kRn5EP7cbZI4qvD7b5k/exec";
+form.onsubmit = async (e) => {
+  e.preventDefault();
+  msg.textContent = "Sending...";
+  try {
+    const res = await fetch(SHEET, { method: "POST", body: new URLSearchParams(new FormData(form)) });
+    const data = await res.json();
+    if (!data.ok) throw 0;
+    form.innerHTML = "<h3>You're in! We'll email you the Zoom link.</h3>";
+    confetti ()
+  } catch {
+    msg.textContent = "Something went wrong. Please email diab210111@diabstudents.com";
+  }
+};
+</script>
+</body>
+</html>
