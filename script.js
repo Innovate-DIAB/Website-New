@@ -81,7 +81,7 @@ inno.onpointerup = () => {
 };
 
 // Inno talks
-const lines = [next.textContent, "Free food at meetings 🍕", "Have you shipped yet?", "I'm Inno, the club brain!", "Psst… check out the gallery", "Not at DIAB? Join us on Zoom on Fridays!"];
+const lines = [next.textContent, "Free food at meetings 🍕", "Have you shipped yet?", "I'm Inno, the club brain!", "Psst… check out the gallery"];
 let bubbleTimer;
 function talk() {
   bubble.textContent = lines[Math.floor(Math.random() * lines.length)];

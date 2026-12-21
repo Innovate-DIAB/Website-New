@@ -13,9 +13,8 @@ The website for **Innovate@DIAB**, the [Hack Club](https://hackclub.com) at Duba
 - **About** with live stats that count up as you scroll
 - **Team** cards that flip over to show each person's bio
 - **Projects**: three random approved projects pulled live from the gallery on every visit
-- **Events**, **FAQ** and **Join** (DIAB students and students from other schools)
+- **Events**, **FAQ** and **Join** with in-person meeting details
 - **Inno**, our brain mascot: walks around the edges of the screen, talks when you click it, can be dragged and dropped, and squishes when you double-click it
-- **External sign-up form** (`signup.html`) that saves to the club's Google Sheet, with confetti when it sends
 - A **404 page** for links that don't exist
 
 ## Files
@@ -25,7 +24,6 @@ The website for **Innovate@DIAB**, the [Hack Club](https://hackclub.com) at Duba
 | `index.html` | The main page |
 | `style.css` | All the styling (colours are at the top in `:root`) |
 | `script.js` | Photos, team, countdown, Inno, stats and live projects |
-| `signup.html` | Sign-up form for students from other schools |
 | `404.html` | "This page didn't ship yet" page |
 | `images/meetings/` | Photos for the scrolling strip |
 | `images/team/` | Team photos (file name = the third item in each `team` line in `script.js`) |
@@ -51,7 +49,8 @@ Work happens on `main`; the live site is served by GitHub Pages from the `gh-pag
 git push origin main
 git checkout gh-pages
 git pull origin gh-pages
-git checkout main -- index.html style.css script.js signup.html 404.html images
+git checkout main -- index.html style.css script.js 404.html images
+git rm --ignore-unmatch signup.html
 git commit -m "Update site"
 git push origin gh-pages
 git checkout main
@@ -61,8 +60,7 @@ The live site updates a minute or two after the push. Never force-push `gh-pages
 
 ## Join us
 
-- **DIAB students:** Wednesdays at lunchtime, Mr. Razzaq's room (F26). [Sign up](https://forms.cloud.microsoft/r/DDFd4ajd7E)
-- **Other schools:** Fridays on Zoom. [Sign up](https://innovatediab.dino.icu/signup.html)
+- **DIAB students:** Wednesdays at lunchtime, Mr. Razzaq's room (F26).
 
 Instagram [@innovateat_diab](https://www.instagram.com/innovateat_diab/) · TikTok [@innovatediab](https://www.tiktok.com/@innovatediab) · YouTube [@InnovateDIAB](https://www.youtube.com/@InnovateDIAB)
 
