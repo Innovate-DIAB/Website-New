@@ -8,7 +8,7 @@ for (const p of [...photos, ...photos]) {
 // ===== TEAM: [name, role, photo file name, bio] =====
 const team = [
   ["Saikrish Elangovan", "Co-President", "sai", "Into coding and AI. On the winning team at Boeing's AI Hackathon."],
-  ["Aditya Jain", "Co-President", "aditya", "Loves coding and AI. Won multiple inter-school competitions."],
+  ["Aditya Jain", "Co-President", "aditya", "Loves coding and AI. Won multiple inter-school competitions and Boeing's AI Hackathon."],
   ["Navya Gupta", "Head of Events", "navya", "Performer since age 3 who loves hosting events."],
   ["Zina Al Baddad", "Head of Communications", "zina", "Cinema fan and travel writer."],
   ["Aashritha Reddy Settipalli", "Communications", "aashritha", "TEDx speaker and cross country runner."],
@@ -81,7 +81,7 @@ inno.onpointerup = () => {
 };
 
 // Inno talks
-const lines = [next.textContent, "Free food at meetings 🍕", "Have you shipped yet?", "I'm Inno, the club brain!", "Psst… check out the gallery", "Not at DIAB? Join us on Zoom on Fridays!"];
+const lines = [next.textContent, "Free food at meetings 🍕", "Have you shipped yet?", "I'm Inno, the club brain!", "Psst… check out the gallery"];
 let bubbleTimer;
 function talk() {
   bubble.textContent = lines[Math.floor(Math.random() * lines.length)];
