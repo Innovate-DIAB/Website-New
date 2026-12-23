@@ -54,6 +54,11 @@ nav { position:sticky; top:0; z-index:9; display:flex; align-items:center; gap:1
 .note { display:inline-block; background:#fffbea; padding:2rem; rotate:-1deg; border-top:8px solid var(--red); box-shadow:0 6px 12px #0002; }
 footer { background:var(--green); color:#fff; text-align:center; padding:2rem; }
 
+/* donations */
+.donors { display:block; width:fit-content; max-width:100%; margin:1.5rem auto; padding:1.5rem 2rem; background:var(--card); border:3px solid var(--green); border-radius:14px; box-shadow:4px 4px 0 var(--green); }
+.donors h3 { font-size:1rem; margin-bottom:.8rem; }
+.donors img { display:block; margin:auto; border-radius:14px; }
+
 /* phones */
 @media (max-width:700px) {
   #about { grid-template-columns:1fr; }
