@@ -16,6 +16,7 @@ const team = [
   ["Ada Narain", "Design & Social Media", "ada", "Singer, performer and huge Friends fan."],
   ["Reyansh Singh", "Social Media", "reyansh", "Into woodworking, architecture and sustainability."],
   ["Salvador Vasco Lopes", "Tech Team Head", "salvador", "Gamer who codes and builds in CAD."],
+  ["Rudrakshi Chaudhary", "Tech Support Lead", "rud", "Passionate for coding, AI, design, and building gadgets"]
   ["Arjun Chopra", "Tech Innovation Lead", "arjun", "Problem-solver who brings tech into real life."],
   ["Kriyansh Aggarwal", "Chief Finance Officer", "kriyansh", "Cricket fan with a head for business."],
   ["Riaan Parikh", "Finance Director", "riaan", "Ten years of 3D printing, coding and tech."],
