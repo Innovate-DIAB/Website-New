@@ -2,7 +2,7 @@
 
 The website for **Innovate@DIAB**, the [Hack Club](https://hackclub.com) at Dubai International Academy Al Barsha.
 
-**Live site:** https://innovatediab.dino.icu  
+**Live site:** [https://innovatediab.dino.icu  ](https://innovatediab.club/)
 **Project gallery:** https://innovatediab-gallery.dino.icu
 
 > Build. Create. Innovate.
